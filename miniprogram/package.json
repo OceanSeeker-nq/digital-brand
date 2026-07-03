@@ -1,0 +1,9 @@
+{
+  "name": "website-factory-miniprogram",
+  "version": "1.0.0",
+  "description": "商户官网小程序工厂",
+  "main": "app.js",
+  "dependencies": {
+    "@vant/weapp": "^1.11.7"
+  }
+}

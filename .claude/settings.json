@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/claude-code-settings.json",
+  "model": "sonnet",
+  "outputStyle": "Concise",
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run dev)",
+      "Bash(npm run build)",
+      "Bash(npx eslint *)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)", 
+      "Read(./config/secret_keys.json)"
+    ]
+  }
+}

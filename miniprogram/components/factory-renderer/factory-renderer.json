@@ -1,0 +1,9 @@
+{
+  "component": true,
+  "usingComponents": {
+    "hero01": "/components/hero/hero01/index",
+    "hero02": "/components/hero/hero02/index",
+    "case-list02": "/components/cases/case-list02/index",
+    "footer01": "/components/footer/footer01/index"
+  }
+}

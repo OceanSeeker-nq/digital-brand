@@ -1,0 +1,55 @@
+<!--
+  factory-renderer 模板
+  遍历 components 数组，根据 type 匹配具体业务组件
+  每个子组件都传入 cssVariables 以支持主题变量
+-->
+<view class="factory-root" style="{{cssVariablesStr}}">
+  <block wx:for="{{list}}" wx:key="id">
+
+    <!-- ========== Hero 类 ========== -->
+    <hero01
+      wx:if="{{item.type === 'Hero01'}}"
+      data="{{item.data}}"
+      css-variables="{{cssVariables}}"
+    />
+
+    <hero02
+      wx:elif="{{item.type === 'Hero02'}}"
+      data="{{item.data}}"
+      css-variables="{{cssVariables}}"
+    />
+
+    <!-- 预留扩展 Hero03 -->
+    <view wx:elif="{{item.type === 'Hero03'}}" class="placeholder">
+      <text>Hero03 组件待接入</text>
+    </view>
+
+    <!-- ========== 案例展示类 ========== -->
+    <case-list02
+      wx:elif="{{item.type === 'CaseList02'}}"
+      data="{{item.data}}"
+      css-variables="{{cssVariables}}"
+    />
+
+    <!-- 预留扩展 CaseList01 / CaseWaterfall -->
+    <view wx:elif="{{item.type === 'CaseList01'}}" class="placeholder">
+      <text>CaseList01 组件待接入</text>
+    </view>
+    <view wx:elif="{{item.type === 'CaseWaterfall'}}" class="placeholder">
+      <text>CaseWaterfall 组件待接入</text>
+    </view>
+
+    <!-- ========== 底部类 ========== -->
+    <footer01
+      wx:elif="{{item.type === 'Footer01'}}"
+      data="{{item.data}}"
+      css-variables="{{cssVariables}}"
+    />
+
+    <!-- ========== 未匹配类型占位（调试期可见，生产可移除） ========== -->
+    <view wx:else class="placeholder placeholder--unknown">
+      <text>未注册组件: {{item.type}}</text>
+    </view>
+
+  </block>
+</view>

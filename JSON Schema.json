@@ -1,0 +1,19 @@
+[
+  {
+    "type": "Hero01",
+    "id": "c_123456",
+    "data": {
+      "title": "专业装修服务",
+      "subtitle": "10年经验",
+      "bg_image": "https://..."
+    }
+  },
+  {
+    "type": "CaseList02",
+    "id": "c_789012",
+    "data": {
+      "limit": 6,
+      "style": "card"
+    }
+  }
+]

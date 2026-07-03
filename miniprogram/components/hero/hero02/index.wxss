@@ -1,0 +1,104 @@
+/**
+ * Hero02 样式 — 左右布局 · 纯原生组件
+ *
+ * 主题变量引用：
+ *   var(--primary-color)   主色调（标题色）
+ *   var(--btn-radius)      圆角（封面 + 播放按钮）
+ */
+
+.hero02 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40rpx 32rpx;
+  background: #fff;
+  gap: 32rpx;
+}
+
+/* ===== 左侧文案 ===== */
+
+.hero02__text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* 防止文字溢出挤压右侧 */
+}
+
+.hero02__title {
+  font-size: 38rpx;
+  font-weight: 700;
+  color: var(--primary-color, #333);
+  line-height: 1.3;
+  word-break: break-all;
+}
+
+.hero02__subtitle {
+  margin-top: 16rpx;
+  font-size: 26rpx;
+  color: #999;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+/* ===== 右侧视频封面 ===== */
+
+.hero02__video {
+  position: relative;
+  width: 260rpx;
+  height: 180rpx;
+  flex-shrink: 0;
+  border-radius: var(--btn-radius, 12rpx);
+  overflow: hidden;
+}
+
+.hero02__cover {
+  width: 100%;
+  height: 100%;
+}
+
+.hero02__cover-fallback {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #f0f0f0;
+}
+
+/* ===== 播放遮罩 + 纯 CSS 播放图标 ===== */
+
+.hero02__play-mask {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* 白色半透明圆形底 */
+.hero02__play-btn {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 纯 CSS 三角形播放图标 */
+.hero02__play-triangle {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 14rpx 0 14rpx 24rpx;
+  border-color: transparent transparent transparent var(--primary-color, #1989fa);
+  margin-left: 6rpx; /* 视觉居中微调 */
+}

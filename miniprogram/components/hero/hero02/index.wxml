@@ -1,0 +1,28 @@
+<view class="hero02" style="{{cssVariablesStr}}">
+  <!-- 左侧：标题 + 简介 -->
+  <view class="hero02__text">
+    <text class="hero02__title">{{data.title}}</text>
+    <text wx:if="{{data.subtitle}}" class="hero02__subtitle">{{data.subtitle}}</text>
+  </view>
+
+  <!-- 右侧：视频封面 + 播放图标 -->
+  <view class="hero02__video" bindtap="onVideoTap">
+    <!-- 封面图（原生 image，支持懒加载 + 圆角 + 错误兜底） -->
+    <image
+      class="hero02__cover"
+      src="{{data.video_cover}}"
+      mode="aspectFill"
+      lazy-load
+      binderror="onCoverError"
+    />
+    <!-- 封面图加载失败灰色占位 -->
+    <view wx:if="{{coverFailed}}" class="hero02__cover-fallback" />
+
+    <!-- 播放图标叠加层（纯 CSS 三角形） -->
+    <view class="hero02__play-mask">
+      <view class="hero02__play-btn">
+        <view class="hero02__play-triangle" />
+      </view>
+    </view>
+  </view>
+</view>

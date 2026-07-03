@@ -1,0 +1,73 @@
+Loading project all files...
+Loading project all files success
+编译 app.json
+编译 ext.json
+编译 1 个页面json文件
+components/hero/hero02/index.json: ["usingComponents"]["van-image"]: "@vant/weapp/image/index"，在 C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/miniprogram_npm/@vant/weapp/image/index/index 路径下未找到组件
+Loading project all files...
+Loading project all files...
+Loading project all files success
+Loading project all files success
+Loading project all files...
+Loading project all files success
+编译 app.json
+编译 ext.json
+编译 1 个页面json文件
+components/hero/hero02/index.json: ["usingComponents"]["van-image"]: "@vant/weapp/image/index"，在 C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/miniprogram_npm/@vant/weapp/image/index/index 路径下未找到组件
+编译 app.json
+编译 ext.json
+编译 1 个页面json文件
+components/hero/hero02/index.json: ["usingComponents"]["van-image"]: "@vant/weapp/image/index"，在 C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/miniprogram_npm/@vant/weapp/image/index/index 路径下未找到组件
+编译 app.json
+编译 ext.json
+编译 1 个页面json文件
+components/hero/hero02/index.json: ["usingComponents"]["van-image"]: "@vant/weapp/image/index"，在 C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/miniprogram_npm/@vant/weapp/image/index/index 路径下未找到组件
+编译 app.json
+编译 ext.json
+编译 1 个页面json文件
+components/hero/hero02/index.json: ["usingComponents"]["van-image"]: "@vant/weapp/image/index"，在 C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/hero02/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/hero/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/components/miniprogram_npm/@vant/weapp/image/index/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/miniprogram_npm/@vant/weapp/image/index
+C:/Users/whyli/Desktop/website-factory/miniprogram/miniprogram_npm/@vant/weapp/image/index/index 路径下未找到组件

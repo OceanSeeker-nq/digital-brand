@@ -1,0 +1,37 @@
+.footer01 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16rpx 32rpx;
+  padding-bottom: calc(16rpx + env(safe-area-inset-bottom));
+  background: #fff;
+  box-shadow: 0 -2rpx 12rpx rgba(0, 0, 0, 0.06);
+  z-index: 100;
+}
+
+.footer01__actions {
+  display: flex;
+  gap: 20rpx;
+}
+
+.footer01__btn {
+  flex: 1;
+  height: 80rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--btn-radius, 8rpx);
+  font-size: 30rpx;
+  color: #fff;
+}
+
+.footer01__btn--call {
+  color: #fff;
+}
+
+.footer01__btn--wechat {
+  background: #fff;
+  color: var(--primary-color, #1989fa);
+  border: 2rpx solid var(--primary-color, #1989fa);
+}

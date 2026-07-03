@@ -1,0 +1,75 @@
+/**
+ * pages/index 样式
+ * 仅处理 loading / error 状态页样式，正常渲染由 factory-renderer 接管
+ */
+
+.page-index {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ====== 通用状态容器 ====== */
+.state-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* ====== 加载中 ====== */
+.state-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.state-loading__spinner {
+  width: 60rpx;
+  height: 60rpx;
+  border: 6rpx solid #eee;
+  border-top-color: var(--primary-color, #1989fa);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.state-loading__text {
+  font-size: 28rpx;
+  color: #999;
+}
+
+/* ====== 错误状态 ====== */
+.state-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20rpx;
+  padding: 0 64rpx;
+}
+
+.state-error__icon {
+  font-size: 80rpx;
+}
+
+.state-error__msg {
+  font-size: 28rpx;
+  color: #999;
+  text-align: center;
+}
+
+.state-error__btn {
+  margin-top: 16rpx;
+  padding: 16rpx 48rpx;
+  background: var(--primary-color, #1989fa);
+  color: #fff;
+  border-radius: var(--btn-radius, 8px);
+  font-size: 28rpx;
+}

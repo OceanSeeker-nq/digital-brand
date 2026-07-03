@@ -1,0 +1,47 @@
+.case-list02 {
+  padding: 32rpx;
+}
+
+.case-list02__header {
+  margin-bottom: 24rpx;
+}
+
+.case-list02__title {
+  font-size: 34rpx;
+  font-weight: 600;
+  color: var(--primary-color, #333);
+}
+
+.case-list02__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20rpx;
+}
+
+.case-list02__card {
+  width: calc(50% - 10rpx);
+  border-radius: var(--btn-radius, 12rpx);
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+}
+
+.case-list02__cover {
+  width: 100%;
+  height: 240rpx;
+}
+
+.case-list02__name {
+  display: block;
+  padding: 16rpx;
+  font-size: 28rpx;
+  color: #333;
+  text-align: center;
+}
+
+.case-list02__empty {
+  padding: 60rpx 0;
+  text-align: center;
+  color: #999;
+  font-size: 26rpx;
+}

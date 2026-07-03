@@ -1,0 +1,52 @@
+/**
+ * 全局样式 app.wxss
+ *
+ * 仅放置全局重置和 CSS 变量默认值。
+ * 页面和组件内部通过 var(--xxx) 读取，由后台 theme.css_variables 覆盖。
+ */
+
+/* 默认 CSS 变量（兜底值，实际由后台 theme 表下发覆盖） */
+page {
+  --primary-color: #1989fa;
+  --btn-radius: 8px;
+  --text-color: #333;
+  --bg-color: #f7f8fa;
+
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC',
+    'Microsoft YaHei', sans-serif;
+  font-size: 28rpx;
+  color: var(--text-color);
+  background: var(--bg-color);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+
+/* 重置通用元素 */
+view,
+text,
+image,
+scroll-view,
+swiper,
+swiper-item,
+button,
+input,
+textarea {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  background: none;
+  border: none;
+  line-height: inherit;
+}
+
+button::after {
+  border: none;
+}
+
+image {
+  display: block;
+}

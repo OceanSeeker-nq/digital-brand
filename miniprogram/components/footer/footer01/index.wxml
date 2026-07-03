@@ -1,0 +1,19 @@
+<view class="footer01" style="{{cssVariablesStr}}">
+  <view class="footer01__actions">
+    <button
+      wx:if="{{phone}}"
+      class="footer01__btn footer01__btn--call"
+      style="background: var(--primary-color, #1989fa)"
+      bindtap="onCall"
+    >
+      <text>📞 电话咨询</text>
+    </button>
+    <button
+      wx:if="{{wechat}}"
+      class="footer01__btn footer01__btn--wechat"
+      bindtap="onCopyWechat"
+    >
+      <text>💬 复制微信号</text>
+    </button>
+  </view>
+</view>

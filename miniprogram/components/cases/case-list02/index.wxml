@@ -1,0 +1,25 @@
+<view class="case-list02" style="{{cssVariablesStr}}">
+  <view class="case-list02__header">
+    <text class="case-list02__title">案例展示</text>
+  </view>
+  <view class="case-list02__grid">
+    <block wx:for="{{list}}" wx:key="_id">
+      <view
+        class="case-list02__card"
+        data-id="{{item._id}}"
+        bindtap="onCaseTap"
+      >
+        <image
+          class="case-list02__cover"
+          src="{{item.cover}}"
+          mode="aspectFill"
+          lazy-load="true"
+        />
+        <text class="case-list02__name">{{item.title}}</text>
+      </view>
+    </block>
+  </view>
+  <view wx:if="{{list.length === 0}}" class="case-list02__empty">
+    <text>暂无案例</text>
+  </view>
+</view>

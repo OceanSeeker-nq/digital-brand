@@ -1,0 +1,32 @@
+/**
+ * factory-renderer 样式
+ *
+ * 组件本身只做容器布局，具体样式由子组件自行控制。
+ * 所有颜色/圆角/间距等变量通过 cssVariables 注入，
+ * 子组件内部通过 var(--xxx) 读取。
+ */
+
+.factory-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* 未接入组件的占位提示（仅开发期可见） */
+.placeholder {
+  padding: 40rpx 32rpx;
+  text-align: center;
+  color: #999;
+  font-size: 26rpx;
+  background: #f7f8fa;
+  border: 2rpx dashed #ddd;
+  margin: 16rpx 32rpx;
+  border-radius: 12rpx;
+}
+
+.placeholder--unknown {
+  color: #e6a23c;
+  background: #fdf6ec;
+  border-color: #faecd8;
+}

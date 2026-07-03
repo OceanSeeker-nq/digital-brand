@@ -1,0 +1,13 @@
+<view class="hero01" style="{{cssVariablesStr}}">
+  <image
+    class="hero01__bg"
+    src="{{data.bg_image}}"
+    mode="aspectFill"
+    lazy-load="true"
+  />
+  <view class="hero01__mask" />
+  <view class="hero01__body">
+    <text class="hero01__title">{{data.title}}</text>
+    <text wx:if="{{data.subtitle}}" class="hero01__subtitle">{{data.subtitle}}</text>
+  </view>
+</view>
